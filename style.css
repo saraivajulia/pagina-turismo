@@ -1,0 +1,148 @@
+/* Reset básico e configurações globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5F4F0;
+  color: #333333;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Container principal da página */
+#page {
+  max-width: 1120px;
+  margin: 88px auto 48px;
+  padding: 0 24px;
+}
+
+/* Imagens responsivas com bordas arredondadas */
+img {
+  width: 100%;
+  border-radius: 28px;
+  display: block;
+}
+
+/* Tipografia e Hierarquia */
+.headline {
+  display: block;
+  color: #E1624F;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h1, h2, h3 {
+  color: #1B1B1B;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+h3 {
+  font-size: 28px;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+/* Subtítulo abaixo da imagem principal */
+.subtitle {
+  color: #333333;
+  font-size: 16px;
+  font-style: italic;
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* Linha divisória */
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: #D9D9D9;
+  margin: 40px 0;
+}
+
+/* Seção de introdução da lista */
+.intro-list {
+  margin-top: 64px;
+  margin-bottom: 64px;
+}
+
+/* Cards dos destinos */
+.card-travel {
+  margin-bottom: 48px;
+}
+
+.card-travel:last-of-type {
+  margin-bottom: 0;
+}
+
+.card-travel img {
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Lista "Bom para:" */
+.good-for {
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+ul {
+  padding-left: 24px;
+  font-weight: 700;
+}
+
+ul li::marker {
+  color: #333333;
+}
+
+/* Cores de destaque (Accent) */
+.accent-blue {
+  color: #0C51A7;
+}
+
+.accent-orange {
+  color: #E95E10;
+}
+
+.accent-pink {
+  color: #E5245E;
+}
+
+.accent-purple {
+  color: #591B98;
+}
+
+/* Texto de encerramento */
+.closing-text {
+  text-align: center;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  color: #333333;
+  margin-top: 65px;
+}
+
+footer img {
+  width: 16px;
+  height: 16px;
+  border-radius: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
